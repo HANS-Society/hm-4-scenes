@@ -26,7 +26,7 @@ The author’s white arrow enters from the right, pauses beside the sentence and
 
 **25.25–27.00 seconds · Revised card**
 
-Above the moving phrase, the author adds “Show new members” as a new line beneath the original description. The underlined phrase docks below it to complete the suggestion. The white arrow presses “Post” at 26.25. Ease back to the board and hold the updated card, its new sentence and the underline visible, through 27.00.
+Above the moving phrase, the author types “Show them” as a new line beneath the original description. The underlined phrase docks below it to complete the suggestion. The white arrow presses “Post” at 26.25. Ease back to the board and hold the updated card, its new sentence and the underline visible, through 27.00.
 
 ## Sound and text
 
@@ -38,6 +38,6 @@ Use one warm voice. Caption each phrase verbatim in ice-white Space Grotesk. Lea
 - **23.25–25.25 seconds** — “and the author can merge”
 - **25.25–26.75 seconds** — “it into the idea.”
 
-Keep the title and room heading in Unbounded. Set the description, comment and controls in Space Grotesk. The quoted interface text in the shots is exhaustive. The final description reads “An animated guide for new members. Show new members where to leave a comment.”
+Keep the title and room heading in Unbounded. Set the description, comment and controls in Space Grotesk. The quoted interface text in the shots is exhaustive. The final description reads “An animated guide for new members. Show them where to leave a comment.”
 
 Give the upvote a muted tap. Thin the plucked rhythm to a single note under the typing, then leave space for the sentence. Bring the pulse back under the white arrow. Use light clicks for “Comment” and “Merge” and the familiar firm knock for “Post”. Save the chime for the vote.
