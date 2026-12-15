@@ -1,0 +1,194 @@
+{
+  "format": "hans-factory-policy/1",
+  "competition": "hm-4-scenes",
+  "hosts": [
+    "app.joinhans.io",
+    "cheatsheetseries.owasp.org",
+    "datatracker.ietf.org",
+    "developer.mozilla.org",
+    "docs.base.org",
+    "docs.github.com",
+    "docs.soliditylang.org",
+    "docs.superseed.xyz",
+    "eips.ethereum.org",
+    "en.wikipedia.org",
+    "ethereum.org",
+    "github.com",
+    "html.spec.whatwg.org",
+    "joinhans.io",
+    "nodejs.org",
+    "owasp.org",
+    "registry.npmjs.org",
+    "web.dev",
+    "www.joinhans.io",
+    "www.postgresql.org",
+    "www.rfc-editor.org",
+    "www.w3.org"
+  ],
+  "packages": [],
+  "limits": {
+    "maxFileBytes": 100000,
+    "maxLockfileBytes": 2000000,
+    "maxChangedFiles": 100,
+    "maxCodeLineLength": 500,
+    "maxBlobChars": 200,
+    "testTimeoutMs": 60000,
+    "outputBytes": 1000000,
+    "coverageLines": 80,
+    "minEdgeTests": 3
+  },
+  "style": {
+    "finalNewline": true,
+    "trailingSpace": false,
+    "tabs": false,
+    "maxLineLength": 120
+  },
+  "steps": [],
+  "publicTests": {
+    "tests/public/overview.test.mjs": {
+      "tests": 6,
+      "sha256": "00e287318dd8790ffe00d3636a19c4a65eb7d10a8c9d70cd84cab576d8dd7a8e"
+    },
+    "tests/public/scene-01.test.mjs": {
+      "tests": 4,
+      "sha256": "a1d048862558c50228e9aa4f80e2d6d63212b781d2a5df2b70eae8b06118fec8"
+    },
+    "tests/public/scene-02.test.mjs": {
+      "tests": 4,
+      "sha256": "083936fa86aad0847dfd2cd78126a556ac466f27736bd8f77d4b498d2bfe9432"
+    },
+    "tests/public/scene-03.test.mjs": {
+      "tests": 4,
+      "sha256": "df09c9a9497338c60f4466c40de74781a171ce355598d99c2c5c4ed9cc9fc8a1"
+    },
+    "tests/public/scene-04.test.mjs": {
+      "tests": 4,
+      "sha256": "6b29c31d818361d84c5b875b7cb91441325b35d754f5278dbccdec66205abcf7"
+    },
+    "tests/public/scene-05.test.mjs": {
+      "tests": 4,
+      "sha256": "a4a3ec69ad1065f7ca13b3e3e9d043131a96c9ef42e16a3b23837c8cf41dbe0e"
+    },
+    "tests/public/scene-06.test.mjs": {
+      "tests": 4,
+      "sha256": "71cf6053f8f8090bddf5bb1cc32ea204cc085d87c5e05e96ef5b817d984f2228"
+    }
+  },
+  "tasks": {
+    "HM-S01": {
+      "kind": "build",
+      "paths": [
+        "scenes/scene-01/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/scene-01.test.mjs"
+      ]
+    },
+    "HM-S02": {
+      "kind": "build",
+      "paths": [
+        "scenes/scene-02/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/scene-02.test.mjs"
+      ]
+    },
+    "HM-S03": {
+      "kind": "build",
+      "paths": [
+        "scenes/scene-03/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/scene-03.test.mjs"
+      ]
+    },
+    "HM-S04": {
+      "kind": "build",
+      "paths": [
+        "scenes/scene-04/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/scene-04.test.mjs"
+      ]
+    },
+    "HM-S05": {
+      "kind": "build",
+      "paths": [
+        "scenes/scene-05/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/scene-05.test.mjs"
+      ]
+    },
+    "HM-S06": {
+      "kind": "build",
+      "paths": [
+        "scenes/scene-06/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/scene-06.test.mjs"
+      ]
+    },
+    "HM-A01": {
+      "kind": "attack",
+      "target": "HM-S01"
+    },
+    "HM-A02": {
+      "kind": "attack",
+      "target": "HM-S02"
+    },
+    "HM-A03": {
+      "kind": "attack",
+      "target": "HM-S03"
+    },
+    "HM-A04": {
+      "kind": "attack",
+      "target": "HM-S04"
+    },
+    "HM-A05": {
+      "kind": "attack",
+      "target": "HM-S05"
+    },
+    "HM-A06": {
+      "kind": "attack",
+      "target": "HM-S06"
+    },
+    "HM-OV": {
+      "kind": "build",
+      "paths": [
+        "summary/**"
+      ],
+      "packages": [],
+      "dependsOn": [
+        "HM-S01",
+        "HM-S02",
+        "HM-S03",
+        "HM-S04",
+        "HM-S05",
+        "HM-S06"
+      ],
+      "tests": [
+        "tests/public/overview.test.mjs"
+      ]
+    },
+    "HM-AOV": {
+      "kind": "attack",
+      "target": "HM-OV"
+    },
+    "HM-V1": {
+      "kind": "verify"
+    }
+  }
+}
