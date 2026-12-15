@@ -1,0 +1,8 @@
+{
+  "key": "HM-AOV",
+  "kind": "attack",
+  "title": "Check the overview against the scenes",
+  "ubai": 1285,
+  "hours": 3,
+  "target": "HM-OV"
+}

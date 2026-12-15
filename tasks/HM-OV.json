@@ -1,0 +1,22 @@
+{
+  "key": "HM-OV",
+  "kind": "build",
+  "title": "Write the storyboard overview",
+  "ubai": 7714,
+  "hours": 4,
+  "dependsOn": [
+    "HM-S01",
+    "HM-S02",
+    "HM-S03",
+    "HM-S04",
+    "HM-S05",
+    "HM-S06"
+  ],
+  "paths": [
+    "summary/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/overview.test.mjs"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "key": "HM-S05",
+  "kind": "build",
+  "title": "Write scene 05",
+  "ubai": 7714,
+  "hours": 4,
+  "dependsOn": [],
+  "paths": [
+    "scenes/scene-05/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/scene-05.test.mjs"
+  ]
+}
